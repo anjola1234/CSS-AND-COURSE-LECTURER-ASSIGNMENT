@@ -1,0 +1,106 @@
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 10%;
+}
+
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.2em;
+  margin-top: 30px;
+}
+
+h2 {
+  color: #34495e;
+  margin-top: 25px;
+}
+
+h3 {
+  color: #0078d7;
+  margin-bottom: 5px;
+}
+
+/* Horizontal Lines */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, #0078d7, #00bcd4);
+  margin: 25px 0;
+}
+
+/* Article Section */
+article {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Paragraph and Lists */
+p {
+  margin-bottom: 15px;
+}
+
+ul {
+  background: #f0f8ff;
+  padding: 15px 30px;
+  border-radius: 8px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Comment Section */
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #0078d7;
+  border-radius: 6px;
+  outline: none;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 5px #00bcd4;
+}
+
+button {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 0 5%;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

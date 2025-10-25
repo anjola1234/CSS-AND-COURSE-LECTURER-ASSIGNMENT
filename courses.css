@@ -1,0 +1,73 @@
+html {
+    background-color: aliceblue;
+}
+
+h1 {
+    color: rgb(58, 58, 143);
+    text-align: center;
+}
+
+body {
+    border: 10px 10px 10px 10px;
+}
+
+
+.course {
+    color: blue;
+    font-family: Helvetica, Cambria, Ariel;
+    font-size: 24pt;
+}
+
+.lecturer {
+    color: black;
+    font-family: Verdana;
+    margin-left: 50px;
+}
+
+
+
+div {
+    background-color: white;
+    width: 80%;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 50, 0.1);
+}
+
+
+.course {
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, rgba(58,58,143,0.3), rgba(0,0,255,0.1), rgba(58,58,143,0.3));
+    margin: 15px 0;
+    border-radius: 50px;
+}
+
+
+.course:hover {
+    transform: scale(1.02);
+    text-shadow: 0 0 5px rgba(0, 0, 255, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+
+.lecturer:hover {
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+
+@media (max-width: 768px) {
+    div {
+        width: 90%;
+        padding: 20px;
+    }
+    .course {
+        font-size: 18pt;
+    }
+}
